@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Glow Text Effect</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #000; /* কালো ব্যাকগ্রাউন্ড */
+        font-family: Arial, sans-serif;
+    }
+
+    .glow-text {
+        font-size: 50px;
+        font-weight: bold;
+        color: #00ffcc;
+        text-align: center;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        0% {
+            text-shadow:
+                0 0 5px #00ff00,
+                0 0 10px #00ff00,
+                0 0 20px #00ff00;
+        }
+        100% {
+            text-shadow:
+                0 0 10px #00ccff,
+                0 0 20px #00ccff,
+                0 0 40px #00ccff;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="glow-text">
+    Welcome to My Website
+</div>
+
+</body>
+</html>
